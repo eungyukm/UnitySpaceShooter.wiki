@@ -11,7 +11,7 @@
 7. 충돌 처리 하기
 ----------------
 # 프로젝트 다운로드 받기
-1. Url (https://github.com/eungyukm/UnitySpaceShooter)을 클릭 합니다.
+1. Url (https://github.com/eungyukm/UnitySpaceShooter) 을 클릭 합니다.
 2. 
 ![Alt text](/path/to/img.jpg)
 
