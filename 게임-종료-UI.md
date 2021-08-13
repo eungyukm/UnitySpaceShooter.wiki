@@ -38,6 +38,7 @@ public class GameManager : MonoBehaviour
     private void Update() {
         if(Input.GetKeyDown(KeyCode.R))
         {
+            Time.timeScale = 1;
             SceneManager.LoadScene("Main");
         }
     }
@@ -78,6 +79,9 @@ public class BoomObj : MonoBehaviour
             Destroy(other.gameObject);
 
             Instantiate(boomVFX, gameObject.transform.position, Quaternion.identity);
+
+            GameObject gameManagerObj = GameObject.Find("GameManager");
+            gameManagerObj.GetComponent<GameManager>().GameOver();
         }
         else if(other.CompareTag("PlayerBolt"))
         {
@@ -85,11 +89,9 @@ public class BoomObj : MonoBehaviour
 
             Destroy(gameObject);
             Instantiate(boomVFX, gameObject.transform.position, Quaternion.identity);
-
-            GameObject gameManagerObj = GameObject.Find("GameManager");
-            gameObject.GetComponent<GameManager>().GameOver();
         }
     }
 }
+
 
 ```
